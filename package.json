@@ -1,0 +1,5 @@
+{
+  "name": "offline-sync-lab",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*", "server/*"]
+}
